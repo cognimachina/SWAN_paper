@@ -1,0 +1,1636 @@
+Archive member included to satisfy reference by file (symbol)
+
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-ctype_.o)
+                              ../../../sw/lib/source/neorv32_uart.c.o (_ctype_)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-reent.o)
+                              ../../../sw/lib/source/neorv32_newlib.c.o (errno)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-impure.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-reent.o) (_impure_ptr)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memset.o)
+                              ../../../sw/lib/source/neorv32_aux.c.o (memset)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memcpy.o)
+                              ../../../sw/lib/source/neorv32_rte.c.o (memcpy)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-strlen.o)
+                              ../../../sw/lib/source/neorv32_uart.c.o (strlen)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-freer.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-reent.o) (_free_r)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-freer.o) (__malloc_av_)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mlock.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-freer.o) (__malloc_lock)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-impure.o) (__sf)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fwalk.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o) (_fwalk_sglue)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o) (__sread)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-closer.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o) (_close_r)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-lseekr.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o) (_lseek_r)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-readr.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o) (_read_r)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-sbrkr.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-freer.o) (_sbrk_r)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-writer.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o) (_write_r)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fclose.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o) (_fclose_r)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fflush.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fclose.o) (__sflush_r)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+                              ../../../sw/lib/source/neorv32_mtime.c.o (__udivdi3)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+                              ../../../sw/lib/source/neorv32_aux.c.o (__umoddi3)
+/remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+                              /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o) (__clz_tab)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 main.c.o
+ .data          0x00000000        0x0 main.c.o
+ .bss           0x00000000        0x0 main.c.o
+ .srodata.xbus_rd_mergeerrstatus
+                0x00000000        0x4 main.c.o
+ .srodata.xbus_rd_gbgfifodata0
+                0x00000000        0x4 main.c.o
+ .srodata.xbus_rd_gbgfifostatus
+                0x00000000        0x4 main.c.o
+ .srodata.xbus_wr_gbgcfg
+                0x00000000        0x4 main.c.o
+ .srodata.xbus_rd_nodeid
+                0x00000000        0x4 main.c.o
+ .srodata.xbus_wr_ccperbit
+                0x00000000        0x4 main.c.o
+ .srodata.xbus_wr_clkenintf
+                0x00000000        0x4 main.c.o
+ .srodata.xbus_wr_deltaaddrpkt
+                0x00000000        0x4 main.c.o
+ .srodata.xbus_wr_routerfifodata
+                0x00000000        0x4 main.c.o
+ .srodata.xbus_rd_pefifodata
+                0x00000000        0x4 main.c.o
+ .srodata.xbus_rd_pefifostatus
+                0x00000000        0x4 main.c.o
+ .srodata.xbus_rd_routerfifostatus
+                0x00000000        0x4 main.c.o
+ .srodata.dmem_ptr
+                0x00000000        0x4 main.c.o
+ .note.GNU-stack
+                0x00000000        0x0 main.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_wdt.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_wdt.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_wdt.c.o
+ .text.neorv32_wdt_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_wdt.c.o
+ .text.neorv32_wdt_setup
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_wdt.c.o
+ .text.neorv32_wdt_disable
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_wdt.c.o
+ .text.neorv32_wdt_feed
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_wdt.c.o
+ .text.neorv32_wdt_get_cause
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_wdt.c.o
+ .debug_info    0x00000000      0x35c ../../../sw/lib/source/neorv32_wdt.c.o
+ .debug_abbrev  0x00000000      0x159 ../../../sw/lib/source/neorv32_wdt.c.o
+ .debug_loc     0x00000000       0xaf ../../../sw/lib/source/neorv32_wdt.c.o
+ .debug_aranges
+                0x00000000       0x40 ../../../sw/lib/source/neorv32_wdt.c.o
+ .debug_ranges  0x00000000       0x30 ../../../sw/lib/source/neorv32_wdt.c.o
+ .debug_line    0x00000000      0x324 ../../../sw/lib/source/neorv32_wdt.c.o
+ .debug_str     0x00000000      0x5d4 ../../../sw/lib/source/neorv32_wdt.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_wdt.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_wdt.c.o
+ .debug_frame   0x00000000       0x60 ../../../sw/lib/source/neorv32_wdt.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_wdt.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_sdi.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_sdi.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_sdi.c.o
+ .text.neorv32_sdi_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_sdi.c.o
+ .text.neorv32_sdi_setup
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_sdi.c.o
+ .text.neorv32_sdi_disable
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_sdi.c.o
+ .text.neorv32_sdi_enable
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_sdi.c.o
+ .text.neorv32_sdi_get_fifo_depth
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_sdi.c.o
+ .text.neorv32_sdi_put
+                0x00000000       0x28 ../../../sw/lib/source/neorv32_sdi.c.o
+ .text.neorv32_sdi_get
+                0x00000000       0x2c ../../../sw/lib/source/neorv32_sdi.c.o
+ .text.neorv32_sdi_check_cs
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_sdi.c.o
+ .debug_info    0x00000000      0x3a9 ../../../sw/lib/source/neorv32_sdi.c.o
+ .debug_abbrev  0x00000000      0x15a ../../../sw/lib/source/neorv32_sdi.c.o
+ .debug_loc     0x00000000       0xf0 ../../../sw/lib/source/neorv32_sdi.c.o
+ .debug_aranges
+                0x00000000       0x58 ../../../sw/lib/source/neorv32_sdi.c.o
+ .debug_ranges  0x00000000       0x48 ../../../sw/lib/source/neorv32_sdi.c.o
+ .debug_line    0x00000000      0x3a7 ../../../sw/lib/source/neorv32_sdi.c.o
+ .debug_str     0x00000000      0x662 ../../../sw/lib/source/neorv32_sdi.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_sdi.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_sdi.c.o
+ .debug_frame   0x00000000       0x90 ../../../sw/lib/source/neorv32_sdi.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_sdi.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_onewire.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_onewire.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_setup
+                0x00000000       0xbc ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_enable
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_disable
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_sense
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_busy
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_reset
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_reset_get_presence
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_read_bit
+                0x00000000       0x20 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_read_bit_get
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_write_bit
+                0x00000000       0x30 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_read_byte
+                0x00000000       0x20 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_read_byte_get
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_write_byte
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_reset_blocking
+                0x00000000       0x2c ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_read_bit_blocking
+                0x00000000       0x2c ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_write_bit_blocking
+                0x00000000       0x28 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_read_byte_blocking
+                0x00000000       0x34 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text.neorv32_onewire_write_byte_blocking
+                0x00000000       0x28 ../../../sw/lib/source/neorv32_onewire.c.o
+ .debug_info    0x00000000      0x5e1 ../../../sw/lib/source/neorv32_onewire.c.o
+ .debug_abbrev  0x00000000      0x25d ../../../sw/lib/source/neorv32_onewire.c.o
+ .debug_loc     0x00000000      0x169 ../../../sw/lib/source/neorv32_onewire.c.o
+ .debug_aranges
+                0x00000000       0xb0 ../../../sw/lib/source/neorv32_onewire.c.o
+ .debug_ranges  0x00000000       0xa0 ../../../sw/lib/source/neorv32_onewire.c.o
+ .debug_line    0x00000000      0x7de ../../../sw/lib/source/neorv32_onewire.c.o
+ .debug_str     0x00000000      0x872 ../../../sw/lib/source/neorv32_onewire.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_onewire.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_onewire.c.o
+ .debug_frame   0x00000000      0x190 ../../../sw/lib/source/neorv32_onewire.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_onewire.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_rte.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_rte.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_rte.c.o
+ .text.__neorv32_rte_core
+                0x00000000      0x300 ../../../sw/lib/source/neorv32_rte.c.o
+ .rodata.__neorv32_rte_core
+                0x00000000       0xa4 ../../../sw/lib/source/neorv32_rte.c.o
+ .text.__neorv32_rte_print_hex_word
+                0x00000000       0xac ../../../sw/lib/source/neorv32_rte.c.o
+ .rodata.neorv32_rte_debug_handler.str1.4
+                0x00000000      0x205 ../../../sw/lib/source/neorv32_rte.c.o
+ .text.neorv32_rte_debug_handler
+                0x00000000      0x2b4 ../../../sw/lib/source/neorv32_rte.c.o
+ .rodata.neorv32_rte_debug_handler
+                0x00000000       0x30 ../../../sw/lib/source/neorv32_rte.c.o
+ .text.neorv32_rte_handler_install
+                0x00000000       0x2c ../../../sw/lib/source/neorv32_rte.c.o
+ .text.neorv32_rte_handler_uninstall
+                0x00000000       0x34 ../../../sw/lib/source/neorv32_rte.c.o
+ .text.neorv32_rte_setup
+                0x00000000       0x60 ../../../sw/lib/source/neorv32_rte.c.o
+ .text.neorv32_rte_context_get
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_rte.c.o
+ .text.neorv32_rte_context_put
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_rte.c.o
+ .text.neorv32_rte_print_hw_version
+                0x00000000       0xcc ../../../sw/lib/source/neorv32_rte.c.o
+ .rodata.neorv32_rte_print_hw_config.str1.4
+                0x00000000      0x4ff ../../../sw/lib/source/neorv32_rte.c.o
+ .text.neorv32_rte_print_hw_config
+                0x00000000      0xdc4 ../../../sw/lib/source/neorv32_rte.c.o
+ .rodata.neorv32_rte_print_about.str1.4
+                0x00000000       0xc7 ../../../sw/lib/source/neorv32_rte.c.o
+ .text.neorv32_rte_print_about
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_rte.c.o
+ .text.neorv32_rte_print_logo
+                0x00000000      0x13c ../../../sw/lib/source/neorv32_rte.c.o
+ .rodata.neorv32_rte_print_license.str1.4
+                0x00000000      0x649 ../../../sw/lib/source/neorv32_rte.c.o
+ .text.neorv32_rte_print_license
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_rte.c.o
+ .rodata.hex_symbols.0
+                0x00000000       0x11 ../../../sw/lib/source/neorv32_rte.c.o
+ .bss.__neorv32_rte_vector_lut
+                0x00000000       0x74 ../../../sw/lib/source/neorv32_rte.c.o
+ .rodata        0x00000000       0x7e ../../../sw/lib/source/neorv32_rte.c.o
+ .debug_info    0x00000000     0x2501 ../../../sw/lib/source/neorv32_rte.c.o
+ .debug_abbrev  0x00000000      0x459 ../../../sw/lib/source/neorv32_rte.c.o
+ .debug_loc     0x00000000      0xc8b ../../../sw/lib/source/neorv32_rte.c.o
+ .debug_aranges
+                0x00000000       0x80 ../../../sw/lib/source/neorv32_rte.c.o
+ .debug_ranges  0x00000000      0x120 ../../../sw/lib/source/neorv32_rte.c.o
+ .debug_line    0x00000000     0x1f89 ../../../sw/lib/source/neorv32_rte.c.o
+ .debug_str     0x00000000     0x186f ../../../sw/lib/source/neorv32_rte.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_rte.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_rte.c.o
+ .debug_frame   0x00000000      0x1f0 ../../../sw/lib/source/neorv32_rte.c.o
+ .riscv.attributes
+                0x00000000       0x4c ../../../sw/lib/source/neorv32_rte.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .text.neorv32_gptmr_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .text.neorv32_gptmr_setup
+                0x00000000       0x2c ../../../sw/lib/source/neorv32_gptmr.c.o
+ .text.neorv32_gptmr_disable
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .text.neorv32_gptmr_enable
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .text.neorv32_gptmr_irq_ack
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .debug_info    0x00000000      0x310 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .debug_abbrev  0x00000000      0x144 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .debug_loc     0x00000000       0x61 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .debug_aranges
+                0x00000000       0x40 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .debug_ranges  0x00000000       0x30 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .debug_line    0x00000000      0x2cd ../../../sw/lib/source/neorv32_gptmr.c.o
+ .debug_str     0x00000000      0x5a7 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .debug_frame   0x00000000       0x60 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_gptmr.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .text.neorv32_cpu_amoswapw
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .text.neorv32_cpu_amoaddw
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .text.neorv32_cpu_amoandw
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .text.neorv32_cpu_amoorw
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .text.neorv32_cpu_amoxorw
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .text.neorv32_cpu_amomaxw
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .text.neorv32_cpu_amomaxuw
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .text.neorv32_cpu_amominw
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .text.neorv32_cpu_amominuw
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .debug_info    0x00000000      0x27f ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .debug_abbrev  0x00000000       0xce ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .debug_loc     0x00000000       0x4e ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .debug_aranges
+                0x00000000       0x60 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .debug_ranges  0x00000000       0x50 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .debug_line    0x00000000      0x205 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .debug_str     0x00000000      0x2b3 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .debug_frame   0x00000000       0xa0 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_cpu_amo.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .text.neorv32_sysinfo_get_clk
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .text.neorv32_sysinfo_set_clk
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .debug_info    0x00000000      0x15f ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .debug_abbrev  0x00000000       0xea ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .debug_aranges
+                0x00000000       0x28 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .debug_ranges  0x00000000       0x18 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .debug_line    0x00000000      0x1a5 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .debug_str     0x00000000      0x240 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .debug_frame   0x00000000       0x30 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_sysinfo.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_crc.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_crc.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_crc.c.o
+ .text.neorv32_crc_available
+                0x00000000        0xc ../../../sw/lib/source/neorv32_crc.c.o
+ .text.neorv32_crc_setup
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_crc.c.o
+ .text.neorv32_crc_block
+                0x00000000       0x2c ../../../sw/lib/source/neorv32_crc.c.o
+ .text.neorv32_crc_single
+                0x00000000        0xc ../../../sw/lib/source/neorv32_crc.c.o
+ .text.neorv32_crc_get
+                0x00000000        0xc ../../../sw/lib/source/neorv32_crc.c.o
+ .debug_info    0x00000000      0x31e ../../../sw/lib/source/neorv32_crc.c.o
+ .debug_abbrev  0x00000000      0x151 ../../../sw/lib/source/neorv32_crc.c.o
+ .debug_loc     0x00000000       0x5e ../../../sw/lib/source/neorv32_crc.c.o
+ .debug_aranges
+                0x00000000       0x40 ../../../sw/lib/source/neorv32_crc.c.o
+ .debug_ranges  0x00000000       0x30 ../../../sw/lib/source/neorv32_crc.c.o
+ .debug_line    0x00000000      0x2b8 ../../../sw/lib/source/neorv32_crc.c.o
+ .debug_str     0x00000000      0x50a ../../../sw/lib/source/neorv32_crc.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_crc.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_crc.c.o
+ .debug_frame   0x00000000       0x60 ../../../sw/lib/source/neorv32_crc.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_crc.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_neoled.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_neoled.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_neoled.c.o
+ .text.neorv32_neoled_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_neoled.c.o
+ .text.neorv32_neoled_setup
+                0x00000000       0x54 ../../../sw/lib/source/neorv32_neoled.c.o
+ .text.neorv32_neoled_setup_ws2812
+                0x00000000       0x9c ../../../sw/lib/source/neorv32_neoled.c.o
+ .text.neorv32_neoled_set_mode
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_neoled.c.o
+ .text.neorv32_neoled_strobe_nonblocking
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_neoled.c.o
+ .text.neorv32_neoled_strobe_blocking
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_neoled.c.o
+ .text.neorv32_neoled_enable
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_neoled.c.o
+ .text.neorv32_neoled_disable
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_neoled.c.o
+ .text.neorv32_neoled_write_blocking
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_neoled.c.o
+ .text.neorv32_neoled_get_buffer_size
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_neoled.c.o
+ .rodata        0x00000000       0x10 ../../../sw/lib/source/neorv32_neoled.c.o
+ .debug_info    0x00000000      0x64f ../../../sw/lib/source/neorv32_neoled.c.o
+ .debug_abbrev  0x00000000      0x23d ../../../sw/lib/source/neorv32_neoled.c.o
+ .debug_loc     0x00000000      0x2b7 ../../../sw/lib/source/neorv32_neoled.c.o
+ .debug_aranges
+                0x00000000       0x68 ../../../sw/lib/source/neorv32_neoled.c.o
+ .debug_ranges  0x00000000       0x58 ../../../sw/lib/source/neorv32_neoled.c.o
+ .debug_line    0x00000000      0x662 ../../../sw/lib/source/neorv32_neoled.c.o
+ .debug_str     0x00000000      0x998 ../../../sw/lib/source/neorv32_neoled.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_neoled.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_neoled.c.o
+ .debug_frame   0x00000000       0xbc ../../../sw/lib/source/neorv32_neoled.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_neoled.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_xirq.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_xirq.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.__neorv32_xirq_core
+                0x00000000       0x50 ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.__neorv32_xirq_dummy_handler
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.neorv32_xirq_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.neorv32_xirq_setup
+                0x00000000       0x44 ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.neorv32_xirq_global_enable
+                0x00000000        0xc ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.neorv32_xirq_global_disable
+                0x00000000        0xc ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.neorv32_xirq_get_num
+                0x00000000       0x54 ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.neorv32_xirq_setup_trigger
+                0x00000000       0x50 ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.neorv32_xirq_clear_pending
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.neorv32_xirq_channel_enable
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.neorv32_xirq_channel_disable
+                0x00000000       0x20 ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.neorv32_xirq_install
+                0x00000000       0x2c ../../../sw/lib/source/neorv32_xirq.c.o
+ .text.neorv32_xirq_uninstall
+                0x00000000       0x50 ../../../sw/lib/source/neorv32_xirq.c.o
+ .bss.__neorv32_xirq_vector_lut
+                0x00000000       0x80 ../../../sw/lib/source/neorv32_xirq.c.o
+ .debug_info    0x00000000      0xa85 ../../../sw/lib/source/neorv32_xirq.c.o
+ .debug_abbrev  0x00000000      0x2c3 ../../../sw/lib/source/neorv32_xirq.c.o
+ .debug_loc     0x00000000      0x354 ../../../sw/lib/source/neorv32_xirq.c.o
+ .debug_aranges
+                0x00000000       0x80 ../../../sw/lib/source/neorv32_xirq.c.o
+ .debug_ranges  0x00000000       0x70 ../../../sw/lib/source/neorv32_xirq.c.o
+ .debug_line    0x00000000      0x760 ../../../sw/lib/source/neorv32_xirq.c.o
+ .debug_str     0x00000000      0xf69 ../../../sw/lib/source/neorv32_xirq.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_xirq.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_xirq.c.o
+ .debug_frame   0x00000000       0xfc ../../../sw/lib/source/neorv32_xirq.c.o
+ .riscv.attributes
+                0x00000000       0x4c ../../../sw/lib/source/neorv32_xirq.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_slink.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_slink.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_setup
+                0x00000000       0x28 ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_rx_clear
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_tx_clear
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_get_rx_fifo_depth
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_get_tx_fifo_depth
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_get
+                0x00000000        0xc ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_check_last
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_set_dst
+                0x00000000        0xc ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_get_src
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_put
+                0x00000000        0xc ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_put_last
+                0x00000000        0xc ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_rx_status
+                0x00000000       0x30 ../../../sw/lib/source/neorv32_slink.c.o
+ .text.neorv32_slink_tx_status
+                0x00000000       0x30 ../../../sw/lib/source/neorv32_slink.c.o
+ .debug_info    0x00000000      0x533 ../../../sw/lib/source/neorv32_slink.c.o
+ .debug_abbrev  0x00000000      0x184 ../../../sw/lib/source/neorv32_slink.c.o
+ .debug_loc     0x00000000       0xcd ../../../sw/lib/source/neorv32_slink.c.o
+ .debug_aranges
+                0x00000000       0x88 ../../../sw/lib/source/neorv32_slink.c.o
+ .debug_ranges  0x00000000       0x78 ../../../sw/lib/source/neorv32_slink.c.o
+ .debug_line    0x00000000      0x520 ../../../sw/lib/source/neorv32_slink.c.o
+ .debug_str     0x00000000      0x883 ../../../sw/lib/source/neorv32_slink.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_slink.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_slink.c.o
+ .debug_frame   0x00000000       0xf0 ../../../sw/lib/source/neorv32_slink.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_slink.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_mtime.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_mtime.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_mtime.c.o
+ .text.neorv32_mtime_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_mtime.c.o
+ .text.neorv32_mtime_set_time
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_mtime.c.o
+ .text.neorv32_mtime_get_time
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_mtime.c.o
+ .text.neorv32_mtime_set_timecmp
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_mtime.c.o
+ .text.neorv32_mtime_get_timecmp
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_mtime.c.o
+ .text.neorv32_mtime_set_unixtime
+                0x00000000       0x54 ../../../sw/lib/source/neorv32_mtime.c.o
+ .text.neorv32_mtime_get_unixtime
+                0x00000000       0x4c ../../../sw/lib/source/neorv32_mtime.c.o
+ .debug_info    0x00000000      0x4a3 ../../../sw/lib/source/neorv32_mtime.c.o
+ .debug_abbrev  0x00000000      0x20c ../../../sw/lib/source/neorv32_mtime.c.o
+ .debug_loc     0x00000000       0x52 ../../../sw/lib/source/neorv32_mtime.c.o
+ .debug_aranges
+                0x00000000       0x50 ../../../sw/lib/source/neorv32_mtime.c.o
+ .debug_ranges  0x00000000       0x60 ../../../sw/lib/source/neorv32_mtime.c.o
+ .debug_line    0x00000000      0x456 ../../../sw/lib/source/neorv32_mtime.c.o
+ .debug_str     0x00000000      0x5f5 ../../../sw/lib/source/neorv32_mtime.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_mtime.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_mtime.c.o
+ .debug_frame   0x00000000       0xa4 ../../../sw/lib/source/neorv32_mtime.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_mtime.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_uart.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_uart.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_available
+                0x00000000       0x3c ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_setup
+                0x00000000       0xa8 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_get_rx_fifo_depth
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_get_tx_fifo_depth
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_enable
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_disable
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_rtscts_enable
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_rtscts_disable
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_putc
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_rx_clear
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_tx_clear
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_tx_busy
+                0x00000000        0xc ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_getc
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_char_received
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_char_received_get
+                0x00000000        0xc ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_puts
+                0x00000000       0x74 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_vprintf
+                0x00000000      0x210 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_printf
+                0x00000000       0x3c ../../../sw/lib/source/neorv32_uart.c.o
+ .rodata.neorv32_uart_scan.str1.4
+                0x00000000        0x4 ../../../sw/lib/source/neorv32_uart.c.o
+ .text.neorv32_uart_scan
+                0x00000000       0xf8 ../../../sw/lib/source/neorv32_uart.c.o
+ .debug_info    0x00000000      0xa44 ../../../sw/lib/source/neorv32_uart.c.o
+ .debug_abbrev  0x00000000      0x2b9 ../../../sw/lib/source/neorv32_uart.c.o
+ .debug_loc     0x00000000      0x6f2 ../../../sw/lib/source/neorv32_uart.c.o
+ .debug_aranges
+                0x00000000       0xb0 ../../../sw/lib/source/neorv32_uart.c.o
+ .debug_ranges  0x00000000       0xb8 ../../../sw/lib/source/neorv32_uart.c.o
+ .debug_line    0x00000000      0xc03 ../../../sw/lib/source/neorv32_uart.c.o
+ .debug_str     0x00000000      0xa02 ../../../sw/lib/source/neorv32_uart.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_uart.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_uart.c.o
+ .debug_frame   0x00000000      0x1f4 ../../../sw/lib/source/neorv32_uart.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_uart.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_spi.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_spi.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_setup
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_highspeed_enable
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_highspeed_disable
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_get_clock_speed
+                0x00000000       0x78 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_disable
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_enable
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_get_fifo_depth
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_cs_dis
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_put_nonblocking
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_get_nonblocking
+                0x00000000        0xc ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_cs_en_nonblocking
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_cs_en
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_cs_dis_nonblocking
+                0x00000000        0xc ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_check_cs
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_busy
+                0x00000000        0xc ../../../sw/lib/source/neorv32_spi.c.o
+ .text.neorv32_spi_trans
+                0x00000000       0x2c ../../../sw/lib/source/neorv32_spi.c.o
+ .rodata        0x00000000       0x10 ../../../sw/lib/source/neorv32_spi.c.o
+ .debug_info    0x00000000      0x671 ../../../sw/lib/source/neorv32_spi.c.o
+ .debug_abbrev  0x00000000      0x281 ../../../sw/lib/source/neorv32_spi.c.o
+ .debug_loc     0x00000000      0x1f2 ../../../sw/lib/source/neorv32_spi.c.o
+ .debug_aranges
+                0x00000000       0xa0 ../../../sw/lib/source/neorv32_spi.c.o
+ .debug_ranges  0x00000000       0xa8 ../../../sw/lib/source/neorv32_spi.c.o
+ .debug_line    0x00000000      0x69f ../../../sw/lib/source/neorv32_spi.c.o
+ .debug_str     0x00000000      0x890 ../../../sw/lib/source/neorv32_spi.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_spi.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_spi.c.o
+ .debug_frame   0x00000000      0x13c ../../../sw/lib/source/neorv32_spi.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_spi.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_xip.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_xip.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_xip.c.o
+ .text.neorv32_xip_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_xip.c.o
+ .text.neorv32_xip_setup
+                0x00000000       0x7c ../../../sw/lib/source/neorv32_xip.c.o
+ .text.neorv32_xip_start
+                0x00000000       0x50 ../../../sw/lib/source/neorv32_xip.c.o
+ .text.neorv32_xip_highspeed_enable
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_xip.c.o
+ .text.neorv32_xip_highspeed_disable
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_xip.c.o
+ .text.neorv32_xip_get_clock_speed
+                0x00000000       0x74 ../../../sw/lib/source/neorv32_xip.c.o
+ .text.neorv32_xip_spi_trans
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_xip.c.o
+ .rodata        0x00000000       0x10 ../../../sw/lib/source/neorv32_xip.c.o
+ .debug_info    0x00000000      0x547 ../../../sw/lib/source/neorv32_xip.c.o
+ .debug_abbrev  0x00000000      0x205 ../../../sw/lib/source/neorv32_xip.c.o
+ .debug_loc     0x00000000      0x20d ../../../sw/lib/source/neorv32_xip.c.o
+ .debug_aranges
+                0x00000000       0x50 ../../../sw/lib/source/neorv32_xip.c.o
+ .debug_ranges  0x00000000       0x40 ../../../sw/lib/source/neorv32_xip.c.o
+ .debug_line    0x00000000      0x63a ../../../sw/lib/source/neorv32_xip.c.o
+ .debug_str     0x00000000      0x79a ../../../sw/lib/source/neorv32_xip.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_xip.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_xip.c.o
+ .debug_frame   0x00000000       0x90 ../../../sw/lib/source/neorv32_xip.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_xip.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_cfs.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_cfs.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_cfs.c.o
+ .text.neorv32_cfs_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_cfs.c.o
+ .debug_info    0x00000000      0x1f8 ../../../sw/lib/source/neorv32_cfs.c.o
+ .debug_abbrev  0x00000000       0xdb ../../../sw/lib/source/neorv32_cfs.c.o
+ .debug_aranges
+                0x00000000       0x20 ../../../sw/lib/source/neorv32_cfs.c.o
+ .debug_ranges  0x00000000       0x10 ../../../sw/lib/source/neorv32_cfs.c.o
+ .debug_line    0x00000000      0x17e ../../../sw/lib/source/neorv32_cfs.c.o
+ .debug_str     0x00000000      0x485 ../../../sw/lib/source/neorv32_cfs.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_cfs.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_cfs.c.o
+ .debug_frame   0x00000000       0x20 ../../../sw/lib/source/neorv32_cfs.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_cfs.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_gpio.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_gpio.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_gpio.c.o
+ .text.neorv32_gpio_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_gpio.c.o
+ .text.neorv32_gpio_pin_toggle
+                0x00000000       0x24 ../../../sw/lib/source/neorv32_gpio.c.o
+ .text.neorv32_gpio_pin_get
+                0x00000000       0x20 ../../../sw/lib/source/neorv32_gpio.c.o
+ .text.neorv32_gpio_port_set
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_gpio.c.o
+ .text.neorv32_gpio_port_toggle
+                0x00000000       0x20 ../../../sw/lib/source/neorv32_gpio.c.o
+ .text.neorv32_gpio_port_get
+                0x00000000        0xc ../../../sw/lib/source/neorv32_gpio.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_gpio.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_newlib.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_newlib.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_newlib.c.o
+ .text._sbrk    0x00000000       0x50 ../../../sw/lib/source/neorv32_newlib.c.o
+ .text._close   0x00000000        0x8 ../../../sw/lib/source/neorv32_newlib.c.o
+ .text._fstat   0x00000000       0x10 ../../../sw/lib/source/neorv32_newlib.c.o
+ .text._isatty  0x00000000        0x8 ../../../sw/lib/source/neorv32_newlib.c.o
+ .text._lseek   0x00000000        0x8 ../../../sw/lib/source/neorv32_newlib.c.o
+ .text._exit    0x00000000        0xc ../../../sw/lib/source/neorv32_newlib.c.o
+ .text._kill    0x00000000       0x10 ../../../sw/lib/source/neorv32_newlib.c.o
+ .text._getpid  0x00000000        0x8 ../../../sw/lib/source/neorv32_newlib.c.o
+ .text._write   0x00000000       0xbc ../../../sw/lib/source/neorv32_newlib.c.o
+ .text._read    0x00000000       0x8c ../../../sw/lib/source/neorv32_newlib.c.o
+ .text._gettimeofday
+                0x00000000       0x5c ../../../sw/lib/source/neorv32_newlib.c.o
+ .sbss.curr_heap_ptr.0
+                0x00000000        0x4 ../../../sw/lib/source/neorv32_newlib.c.o
+ .debug_info    0x00000000      0x712 ../../../sw/lib/source/neorv32_newlib.c.o
+ .debug_abbrev  0x00000000      0x277 ../../../sw/lib/source/neorv32_newlib.c.o
+ .debug_loc     0x00000000      0x33d ../../../sw/lib/source/neorv32_newlib.c.o
+ .debug_aranges
+                0x00000000       0x70 ../../../sw/lib/source/neorv32_newlib.c.o
+ .debug_ranges  0x00000000       0x60 ../../../sw/lib/source/neorv32_newlib.c.o
+ .debug_line    0x00000000      0x607 ../../../sw/lib/source/neorv32_newlib.c.o
+ .debug_str     0x00000000      0x4a5 ../../../sw/lib/source/neorv32_newlib.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_newlib.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_newlib.c.o
+ .debug_frame   0x00000000      0x114 ../../../sw/lib/source/neorv32_newlib.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_newlib.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_pwm.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_pwm.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_pwm.c.o
+ .text.neorv32_pwm_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_pwm.c.o
+ .text.neorv32_pwm_setup
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_pwm.c.o
+ .text.neorv32_pwm_disable
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_pwm.c.o
+ .text.neorv32_pwm_enable
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_pwm.c.o
+ .text.neorv32_pwm_set
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_pwm.c.o
+ .text.neorv32_pwm_get
+                0x00000000       0x3c ../../../sw/lib/source/neorv32_pwm.c.o
+ .text.neorv32_pmw_get_num_channels
+                0x00000000       0x6c ../../../sw/lib/source/neorv32_pwm.c.o
+ .debug_info    0x00000000      0x46c ../../../sw/lib/source/neorv32_pwm.c.o
+ .debug_abbrev  0x00000000      0x245 ../../../sw/lib/source/neorv32_pwm.c.o
+ .debug_loc     0x00000000      0x1fe ../../../sw/lib/source/neorv32_pwm.c.o
+ .debug_aranges
+                0x00000000       0x50 ../../../sw/lib/source/neorv32_pwm.c.o
+ .debug_ranges  0x00000000       0x40 ../../../sw/lib/source/neorv32_pwm.c.o
+ .debug_line    0x00000000      0x465 ../../../sw/lib/source/neorv32_pwm.c.o
+ .debug_str     0x00000000      0x58b ../../../sw/lib/source/neorv32_pwm.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_pwm.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_pwm.c.o
+ .debug_frame   0x00000000       0x98 ../../../sw/lib/source/neorv32_pwm.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_pwm.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_aux.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_aux.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_aux.c.o
+ .text.neorv32_aux_date2unixtime
+                0x00000000      0x10c ../../../sw/lib/source/neorv32_aux.c.o
+ .text.neorv32_aux_unixtime2date
+                0x00000000      0x238 ../../../sw/lib/source/neorv32_aux.c.o
+ .text.neorv32_aux_hexstr2uint64
+                0x00000000       0x84 ../../../sw/lib/source/neorv32_aux.c.o
+ .text.neorv32_aux_xorshift32
+                0x00000000       0x28 ../../../sw/lib/source/neorv32_aux.c.o
+ .rodata.neorv32_aux_itoa.str1.4
+                0x00000000       0x11 ../../../sw/lib/source/neorv32_aux.c.o
+ .text.neorv32_aux_itoa
+                0x00000000       0xcc ../../../sw/lib/source/neorv32_aux.c.o
+ .sdata.x32.0   0x00000000        0x4 ../../../sw/lib/source/neorv32_aux.c.o
+ .debug_info    0x00000000      0x466 ../../../sw/lib/source/neorv32_aux.c.o
+ .debug_abbrev  0x00000000      0x18c ../../../sw/lib/source/neorv32_aux.c.o
+ .debug_loc     0x00000000      0x660 ../../../sw/lib/source/neorv32_aux.c.o
+ .debug_aranges
+                0x00000000       0x40 ../../../sw/lib/source/neorv32_aux.c.o
+ .debug_ranges  0x00000000       0x30 ../../../sw/lib/source/neorv32_aux.c.o
+ .debug_line    0x00000000      0x9bb ../../../sw/lib/source/neorv32_aux.c.o
+ .debug_str     0x00000000      0x330 ../../../sw/lib/source/neorv32_aux.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_aux.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_aux.c.o
+ .debug_frame   0x00000000       0x9c ../../../sw/lib/source/neorv32_aux.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_aux.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_cpu.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_cpu.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_cpu.c.o
+ .text.neorv32_cpu_get_cycle
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_cpu.c.o
+ .text.neorv32_cpu_set_mcycle
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_cpu.c.o
+ .text.neorv32_cpu_get_instret
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_cpu.c.o
+ .text.neorv32_cpu_set_minstret
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_cpu.c.o
+ .text.neorv32_cpu_delay_ms
+                0x00000000       0xec ../../../sw/lib/source/neorv32_cpu.c.o
+ .text.neorv32_cpu_get_clk_from_prsc
+                0x00000000       0x98 ../../../sw/lib/source/neorv32_cpu.c.o
+ .rodata.neorv32_cpu_get_clk_from_prsc
+                0x00000000       0x1c ../../../sw/lib/source/neorv32_cpu.c.o
+ .text.neorv32_cpu_pmp_get_num_regions
+                0x00000000       0x78 ../../../sw/lib/source/neorv32_cpu.c.o
+ .text.neorv32_cpu_pmp_get_granularity
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_cpu.c.o
+ .text.neorv32_cpu_pmp_configure_region
+                0x00000000      0x174 ../../../sw/lib/source/neorv32_cpu.c.o
+ .rodata.neorv32_cpu_pmp_configure_region
+                0x00000000       0x3c ../../../sw/lib/source/neorv32_cpu.c.o
+ .text.neorv32_cpu_hpm_get_num_counters
+                0x00000000       0x3c ../../../sw/lib/source/neorv32_cpu.c.o
+ .text.neorv32_cpu_hpm_get_size
+                0x00000000       0x50 ../../../sw/lib/source/neorv32_cpu.c.o
+ .text.neorv32_cpu_goto_user_mode
+                0x00000000       0x24 ../../../sw/lib/source/neorv32_cpu.c.o
+ .debug_info    0x00000000     0x17e6 ../../../sw/lib/source/neorv32_cpu.c.o
+ .debug_abbrev  0x00000000      0x32d ../../../sw/lib/source/neorv32_cpu.c.o
+ .debug_loc     0x00000000     0x1050 ../../../sw/lib/source/neorv32_cpu.c.o
+ .debug_aranges
+                0x00000000       0x78 ../../../sw/lib/source/neorv32_cpu.c.o
+ .debug_ranges  0x00000000      0x1e8 ../../../sw/lib/source/neorv32_cpu.c.o
+ .debug_line    0x00000000     0x1329 ../../../sw/lib/source/neorv32_cpu.c.o
+ .debug_str     0x00000000     0x1295 ../../../sw/lib/source/neorv32_cpu.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_cpu.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_cpu.c.o
+ .debug_frame   0x00000000      0x104 ../../../sw/lib/source/neorv32_cpu.c.o
+ .riscv.attributes
+                0x00000000       0x4c ../../../sw/lib/source/neorv32_cpu.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_twi.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_twi.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_setup
+                0x00000000       0x30 ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_get_fifo_depth
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_disable
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_enable
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_busy
+                0x00000000        0xc ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_get
+                0x00000000       0x28 ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_generate_stop
+                0x00000000       0x20 ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_generate_start
+                0x00000000       0x20 ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_send_nonblocking
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_trans
+                0x00000000       0x5c ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_generate_stop_nonblocking
+                0x00000000        0xc ../../../sw/lib/source/neorv32_twi.c.o
+ .text.neorv32_twi_generate_start_nonblocking
+                0x00000000        0xc ../../../sw/lib/source/neorv32_twi.c.o
+ .debug_info    0x00000000      0x51c ../../../sw/lib/source/neorv32_twi.c.o
+ .debug_abbrev  0x00000000      0x1e3 ../../../sw/lib/source/neorv32_twi.c.o
+ .debug_loc     0x00000000      0x1ac ../../../sw/lib/source/neorv32_twi.c.o
+ .debug_aranges
+                0x00000000       0x80 ../../../sw/lib/source/neorv32_twi.c.o
+ .debug_ranges  0x00000000       0x70 ../../../sw/lib/source/neorv32_twi.c.o
+ .debug_line    0x00000000      0x605 ../../../sw/lib/source/neorv32_twi.c.o
+ .debug_str     0x00000000      0x743 ../../../sw/lib/source/neorv32_twi.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_twi.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_twi.c.o
+ .debug_frame   0x00000000       0xf4 ../../../sw/lib/source/neorv32_twi.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_twi.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .text.neorv32_cpu_cfu_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .debug_info    0x00000000      0x49c ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .debug_abbrev  0x00000000       0xf0 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .debug_loc     0x00000000       0x16 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .debug_aranges
+                0x00000000       0x20 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .debug_ranges  0x00000000       0x10 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .debug_line    0x00000000      0x1a7 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .debug_str     0x00000000      0x9a1 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .debug_frame   0x00000000       0x20 ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .riscv.attributes
+                0x00000000       0x4c ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_dma.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_dma.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_dma.c.o
+ .text.neorv32_dma_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_dma.c.o
+ .text.neorv32_dma_enable
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_dma.c.o
+ .text.neorv32_dma_disable
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_dma.c.o
+ .text.neorv32_dma_fence_enable
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_dma.c.o
+ .text.neorv32_dma_fence_disable
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_dma.c.o
+ .text.neorv32_dma_transfer
+                0x00000000       0x34 ../../../sw/lib/source/neorv32_dma.c.o
+ .text.neorv32_dma_transfer_auto
+                0x00000000       0x60 ../../../sw/lib/source/neorv32_dma.c.o
+ .text.neorv32_dma_status
+                0x00000000       0x2c ../../../sw/lib/source/neorv32_dma.c.o
+ .text.neorv32_dma_done
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_dma.c.o
+ .debug_info    0x00000000      0x43a ../../../sw/lib/source/neorv32_dma.c.o
+ .debug_abbrev  0x00000000      0x17c ../../../sw/lib/source/neorv32_dma.c.o
+ .debug_loc     0x00000000      0x168 ../../../sw/lib/source/neorv32_dma.c.o
+ .debug_aranges
+                0x00000000       0x60 ../../../sw/lib/source/neorv32_dma.c.o
+ .debug_ranges  0x00000000       0x50 ../../../sw/lib/source/neorv32_dma.c.o
+ .debug_line    0x00000000      0x485 ../../../sw/lib/source/neorv32_dma.c.o
+ .debug_str     0x00000000      0x6a3 ../../../sw/lib/source/neorv32_dma.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_dma.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_dma.c.o
+ .debug_frame   0x00000000       0xa0 ../../../sw/lib/source/neorv32_dma.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_dma.c.o
+ .text          0x00000000        0x0 ../../../sw/lib/source/neorv32_trng.c.o
+ .data          0x00000000        0x0 ../../../sw/lib/source/neorv32_trng.c.o
+ .bss           0x00000000        0x0 ../../../sw/lib/source/neorv32_trng.c.o
+ .text.neorv32_trng_available
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_trng.c.o
+ .text.neorv32_trng_enable
+                0x00000000       0x30 ../../../sw/lib/source/neorv32_trng.c.o
+ .text.neorv32_trng_disable
+                0x00000000        0x8 ../../../sw/lib/source/neorv32_trng.c.o
+ .text.neorv32_trng_fifo_clear
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_trng.c.o
+ .text.neorv32_trng_get_fifo_depth
+                0x00000000       0x18 ../../../sw/lib/source/neorv32_trng.c.o
+ .text.neorv32_trng_get
+                0x00000000       0x14 ../../../sw/lib/source/neorv32_trng.c.o
+ .text.neorv32_trng_check_sim_mode
+                0x00000000       0x10 ../../../sw/lib/source/neorv32_trng.c.o
+ .debug_info    0x00000000      0x362 ../../../sw/lib/source/neorv32_trng.c.o
+ .debug_abbrev  0x00000000      0x18b ../../../sw/lib/source/neorv32_trng.c.o
+ .debug_loc     0x00000000       0xbc ../../../sw/lib/source/neorv32_trng.c.o
+ .debug_aranges
+                0x00000000       0x50 ../../../sw/lib/source/neorv32_trng.c.o
+ .debug_ranges  0x00000000       0x40 ../../../sw/lib/source/neorv32_trng.c.o
+ .debug_line    0x00000000      0x36f ../../../sw/lib/source/neorv32_trng.c.o
+ .debug_str     0x00000000      0x5ea ../../../sw/lib/source/neorv32_trng.c.o
+ .comment       0x00000000       0x10 ../../../sw/lib/source/neorv32_trng.c.o
+ .note.GNU-stack
+                0x00000000        0x0 ../../../sw/lib/source/neorv32_trng.c.o
+ .debug_frame   0x00000000       0x80 ../../../sw/lib/source/neorv32_trng.c.o
+ .riscv.attributes
+                0x00000000       0x48 ../../../sw/lib/source/neorv32_trng.c.o
+ .text          0x00000000        0x0 ../../../sw/common/crt0.S.o
+ .data          0x00000000        0x0 ../../../sw/common/crt0.S.o
+ .bss           0x00000000        0x0 ../../../sw/common/crt0.S.o
+ .eh_frame      0x00000000       0x2c ../../../sw/common/crt0.S.o
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-ctype_.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-ctype_.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-ctype_.o)
+ .rodata._ctype_
+                0x00000000      0x101 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-ctype_.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-ctype_.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-ctype_.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-ctype_.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-reent.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-reent.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-reent.o)
+ .text._reclaim_reent
+                0x00000000       0xfc /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-reent.o)
+ .sbss.errno    0x00000000        0x4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-reent.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-reent.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-reent.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-reent.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-impure.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-impure.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-impure.o)
+ .sdata._impure_ptr
+                0x00000000        0x4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-impure.o)
+ .data._impure_data
+                0x00000000      0x120 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-impure.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-impure.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-impure.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-impure.o)
+ .text          0x00000000       0xdc /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memset.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memset.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memset.o)
+ .riscv.attributes
+                0x00000000       0x28 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memset.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memcpy.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memcpy.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memcpy.o)
+ .text.memcpy   0x00000000      0x128 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memcpy.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memcpy.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memcpy.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-memcpy.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-strlen.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-strlen.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-strlen.o)
+ .text.strlen   0x00000000       0x8c /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-strlen.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-strlen.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-strlen.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-strlen.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-freer.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-freer.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-freer.o)
+ .text._malloc_trim_r
+                0x00000000      0x15c /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-freer.o)
+ .text._free_r  0x00000000      0x308 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-freer.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-freer.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-freer.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-freer.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .text._malloc_r
+                0x00000000      0x858 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .bss.__malloc_current_mallinfo
+                0x00000000       0x28 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .sbss.__malloc_max_total_mem
+                0x00000000        0x4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .sbss.__malloc_max_sbrked_mem
+                0x00000000        0x4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .sdata.__malloc_sbrk_base
+                0x00000000        0x4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .sbss.__malloc_top_pad
+                0x00000000        0x4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .sdata.__malloc_trim_threshold
+                0x00000000        0x4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .data.__malloc_av_
+                0x00000000      0x408 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mallocr.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mlock.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mlock.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mlock.o)
+ .text.__malloc_lock
+                0x00000000        0x4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mlock.o)
+ .text.__malloc_unlock
+                0x00000000        0x4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mlock.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mlock.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mlock.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-mlock.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .text.__fp_lock
+                0x00000000        0x8 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .text.stdio_exit_handler
+                0x00000000       0x20 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .text.cleanup_stdio
+                0x00000000       0x7c /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .text.__fp_unlock
+                0x00000000        0x8 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .text.global_stdio_init.part.0
+                0x00000000      0x17c /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .text.__sfp    0x00000000      0x13c /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .text.__sinit  0x00000000       0x2c /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .text.__sfp_lock_acquire
+                0x00000000        0x4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .text.__sfp_lock_release
+                0x00000000        0x4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .text.__fp_lock_all
+                0x00000000       0x1c /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .text.__fp_unlock_all
+                0x00000000       0x1c /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .data.__sglue  0x00000000        0xc /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .bss.__sf      0x00000000      0x138 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .sbss.__stdio_exit_handler
+                0x00000000        0x4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-findfp.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fwalk.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fwalk.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fwalk.o)
+ .text._fwalk_sglue
+                0x00000000       0xb4 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fwalk.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fwalk.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fwalk.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fwalk.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o)
+ .text.__sread  0x00000000       0x60 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o)
+ .text.__seofread
+                0x00000000        0x8 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o)
+ .text.__swrite
+                0x00000000       0x90 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o)
+ .text.__sseek  0x00000000       0x68 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o)
+ .text.__sclose
+                0x00000000        0xc /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-stdio.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-closer.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-closer.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-closer.o)
+ .text._close_r
+                0x00000000       0x64 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-closer.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-closer.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-closer.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-closer.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-lseekr.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-lseekr.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-lseekr.o)
+ .text._lseek_r
+                0x00000000       0x70 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-lseekr.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-lseekr.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-lseekr.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-lseekr.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-readr.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-readr.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-readr.o)
+ .text._read_r  0x00000000       0x70 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-readr.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-readr.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-readr.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-readr.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-sbrkr.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-sbrkr.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-sbrkr.o)
+ .text._sbrk_r  0x00000000       0x64 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-sbrkr.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-sbrkr.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-sbrkr.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-sbrkr.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-writer.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-writer.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-writer.o)
+ .text._write_r
+                0x00000000       0x70 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-writer.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-writer.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-writer.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-writer.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fclose.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fclose.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fclose.o)
+ .text._fclose_r
+                0x00000000      0x124 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fclose.o)
+ .text.fclose   0x00000000       0x14 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fclose.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fclose.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fclose.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fclose.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fflush.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fflush.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fflush.o)
+ .text.__sflush_r
+                0x00000000      0x25c /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fflush.o)
+ .text._fflush_r
+                0x00000000       0x64 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fflush.o)
+ .text.fflush   0x00000000       0x9c /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fflush.o)
+ .comment       0x00000000       0x13 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fflush.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fflush.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a(libc_a-fflush.o)
+ .text          0x00000000      0x42c /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .debug_info    0x00000000      0x776 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .debug_abbrev  0x00000000      0x1a6 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .debug_loclists
+                0x00000000      0x6b2 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .debug_aranges
+                0x00000000       0x20 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .debug_rnglists
+                0x00000000       0x8f /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .debug_line    0x00000000      0x97b /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .debug_str     0x00000000      0x26d /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .debug_line_str
+                0x00000000      0x126 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .comment       0x00000000       0x10 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .eh_frame      0x00000000       0x28 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_udivdi3.o)
+ .text          0x00000000      0x3e0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .debug_info    0x00000000      0x7c3 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .debug_abbrev  0x00000000      0x1aa /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .debug_loclists
+                0x00000000      0x521 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .debug_aranges
+                0x00000000       0x20 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .debug_rnglists
+                0x00000000       0x56 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .debug_line    0x00000000      0x98d /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .debug_str     0x00000000      0x26d /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .debug_line_str
+                0x00000000      0x126 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .comment       0x00000000       0x10 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .eh_frame      0x00000000       0x28 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_umoddi3.o)
+ .text          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+ .data          0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+ .bss           0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+ .rodata        0x00000000      0x100 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+ .debug_info    0x00000000       0xed /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+ .debug_abbrev  0x00000000       0x70 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+ .debug_aranges
+                0x00000000       0x18 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+ .debug_line    0x00000000       0x3f /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+ .debug_str     0x00000000      0x1ba /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+ .debug_line_str
+                0x00000000      0x126 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+ .comment       0x00000000       0x10 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+ .note.GNU-stack
+                0x00000000        0x0 /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+ .riscv.attributes
+                0x00000000       0x2a /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a(_clz.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+rom              0x00000000         0x00008000         xr
+ram              0x80000000         0x00000400         xrw
+xip              0xe0000000         0x10000000         xr
+boot             0xffffc000         0x00002000         xr
+io               0xffffe000         0x00002000         xrw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+                0x00008000                        __neorv32_rom_size = 0x8000
+                0x00000400                        __neorv32_ram_size = 0x400
+LOAD main.c.o
+LOAD ../../../sw/lib/source/neorv32_wdt.c.o
+LOAD ../../../sw/lib/source/neorv32_sdi.c.o
+LOAD ../../../sw/lib/source/neorv32_onewire.c.o
+LOAD ../../../sw/lib/source/neorv32_rte.c.o
+LOAD ../../../sw/lib/source/neorv32_gptmr.c.o
+LOAD ../../../sw/lib/source/neorv32_cpu_amo.c.o
+LOAD ../../../sw/lib/source/neorv32_sysinfo.c.o
+LOAD ../../../sw/lib/source/neorv32_crc.c.o
+LOAD ../../../sw/lib/source/neorv32_neoled.c.o
+LOAD ../../../sw/lib/source/neorv32_xirq.c.o
+LOAD ../../../sw/lib/source/neorv32_slink.c.o
+LOAD ../../../sw/lib/source/neorv32_mtime.c.o
+LOAD ../../../sw/lib/source/neorv32_uart.c.o
+LOAD ../../../sw/lib/source/neorv32_spi.c.o
+LOAD ../../../sw/lib/source/neorv32_xip.c.o
+LOAD ../../../sw/lib/source/neorv32_cfs.c.o
+LOAD ../../../sw/lib/source/neorv32_gpio.c.o
+LOAD ../../../sw/lib/source/neorv32_newlib.c.o
+LOAD ../../../sw/lib/source/neorv32_pwm.c.o
+LOAD ../../../sw/lib/source/neorv32_aux.c.o
+LOAD ../../../sw/lib/source/neorv32_cpu.c.o
+LOAD ../../../sw/lib/source/neorv32_twi.c.o
+LOAD ../../../sw/lib/source/neorv32_cpu_cfu.c.o
+LOAD ../../../sw/lib/source/neorv32_dma.c.o
+LOAD ../../../sw/lib/source/neorv32_trng.c.o
+LOAD ../../../sw/common/crt0.S.o
+LOAD /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libm.a
+LOAD /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a
+LOAD /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a
+LOAD /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a
+START GROUP
+LOAD /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libc.a
+LOAD /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/../../../../riscv64-unknown-elf/lib/rv32im/ilp32/libgloss.a
+END GROUP
+LOAD /remote/labware/packages/experimental/riscv-gnu-toolchain/bin/../lib/gcc/riscv64-unknown-elf/14.2.0/rv32im/ilp32/libgcc.a
+                0x00008000                        __neorv32_rom_size = DEFINED (__neorv32_rom_size)?__neorv32_rom_size:0x80000000
+                0x00000400                        __neorv32_ram_size = DEFINED (__neorv32_ram_size)?__neorv32_ram_size:0x2000
+                0x00000000                        __neorv32_heap_size = DEFINED (__neorv32_heap_size)?__neorv32_heap_size:0x0
+                0x00000000                        __neorv32_rom_base = DEFINED (__neorv32_rom_base)?__neorv32_rom_base:0x0
+                0x80000000                        __neorv32_ram_base = DEFINED (__neorv32_ram_base)?__neorv32_ram_base:0x80000000
+
+.text           0x00000000      0x2e8
+                [!provide]                        PROVIDE (__text_start = .)
+                [!provide]                        PROVIDE (__textstart = .)
+ *(.text.crt0)
+ .text.crt0     0x00000000      0x180 ../../../sw/common/crt0.S.o
+                0x00000000                _start
+                0x00000000                __crt0_entry
+                0x00000100                __crt0_main_exit
+ *(.text.unlikely .text.*_unlikely .text.unlikely.*)
+ *(.text.exit .text.exit.*)
+ *(.text.startup .text.startup.*)
+ .text.startup.main
+                0x00000180      0x134 main.c.o
+                0x00000180                main
+ *(.text.hot .text.hot.*)
+ *(SORT_BY_NAME(.text.sorted.*))
+ *(.text .stub .text.* .gnu.linkonce.t.*)
+ .text.neorv32_gpio_pin_set
+                0x000002b4       0x34 ../../../sw/lib/source/neorv32_gpio.c.o
+                0x000002b4                neorv32_gpio_pin_set
+ *(.gnu.warning)
+                0x000002e8                        PROVIDE (__init_array_start = .)
+ *(.preinit_array)
+ *(SORT_BY_INIT_PRIORITY(.init_array.*) SORT_BY_INIT_PRIORITY(.ctors.*))
+ *(.init_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .ctors)
+                0x000002e8                        PROVIDE (__init_array_end = .)
+ *(SORT_NONE(.init))
+ *(SORT_NONE(.fini))
+                0x000002e8                        PROVIDE (__fini_array_start = .)
+ *(SORT_BY_INIT_PRIORITY(.fini_array.*) SORT_BY_INIT_PRIORITY(.dtors.*))
+ *(.fini_array EXCLUDE_FILE(*crtend?.o *crtend.o *crtbegin?.o *crtbegin.o) .dtors)
+                0x000002e8                        PROVIDE (__fini_array_end = .)
+                0x000002e8                        . = ALIGN (0x4)
+                0x000002e8                        PROVIDE (__etext = .)
+                [!provide]                        PROVIDE (_etext = .)
+                [!provide]                        PROVIDE (etext = .)
+
+.rodata         0x000002e8        0x0
+ *(.rodata .rodata.* .gnu.linkonce.r.*)
+ *(.rodata1)
+                0x000002e8                        . = ALIGN (0x4)
+                0x000002e8                        __RODATA_END__ = .
+
+.data           0x80000000        0x0 load address 0x000002e8
+                0x80000000                        __DATA_BEGIN__ = .
+                0x80000000                        __SDATA_BEGIN__ = .
+ *(.sdata2 .sdata2.* .gnu.linkonce.s2.*)
+ *(.data1)
+ *(.data .data.* .gnu.linkonce.d.*)
+ *(.data.rel.ro.local* .gnu.linkonce.d.rel.ro.local.*)
+ *(.data.rel.ro .data.rel.ro.* .gnu.linkonce.d.rel.ro.*)
+ *(.dynamic)
+ *(.srodata.cst16)
+ *(.srodata.cst8)
+ *(.srodata.cst4)
+ *(.srodata.cst2)
+ *(.srodata .srodata.*)
+ *(.sdata .sdata.* .gnu.linkonce.s.*)
+                [!provide]                        PROVIDE (__tdata_start = .)
+ *(.tdata .tdata.* .gnu.linkonce.td.*)
+                0x80000000                        . = ALIGN (0x4)
+                0x80000000                        _edata = .
+                [!provide]                        PROVIDE (edata = .)
+                0x80000000                        __DATA_END__ = .
+                0x80000800                        __global_pointer$ = (__DATA_END__ + 0x800)
+
+.bss            0x80000000        0x4 load address 0x000002e8
+                0x80000000                        __BSS_START__ = .
+ *(.dynsbss)
+ *(.sbss .sbss.* .gnu.linkonce.sb.*)
+ .sbss.node_id  0x80000000        0x4 main.c.o
+ *(.sbss2 .sbss2.* .gnu.linkonce.sb2.*)
+ *(.tbss .tbss.* .gnu.linkonce.tb.*)
+ *(.tcommon)
+ *(.scommon)
+ *(.dynbss)
+ *(.bss .bss.* .gnu.linkonce.b.*)
+                [!provide]                        PROVIDE (__preinit_array_start = .)
+ *(.preinit_array)
+                [!provide]                        PROVIDE (__preinit_array_end = .)
+ *(COMMON)
+                0x80000004                        . = ALIGN ((. != 0x0)?0x4:0x1)
+                0x80000004                        . = ALIGN (0x4)
+                0x80000004                        __BSS_END__ = .
+                0x80000004                        _end = .
+                [!provide]                        PROVIDE (end = .)
+
+.heap           0x80000004        0x0 load address 0x000002e8
+                0x80000004                        PROVIDE (__heap_start = .)
+                0x80000004                        . = ALIGN (0x4)
+                0x00000000                        . = __neorv32_heap_size
+                0x00000000                        . = ALIGN (0x4)
+                0x80000004                        PROVIDE (__heap_end = .)
+
+.jcr
+ *(.jcr)
+
+.got
+ *(.got.plt)
+ *(.igot.plt)
+ *(.got)
+ *(.igot)
+
+.interp
+ *(.interp)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.hash
+ *(.hash)
+
+.gnu.hash
+ *(.gnu.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rela.init
+ *(.rela.init)
+
+.rela.text      0x000002e8        0x0
+ *(.rela.text .rela.text.* .rela.gnu.linkonce.t.*)
+ .rela.text.crt0
+                0x000002e8        0x0 main.c.o
+
+.rela.fini
+ *(.rela.fini)
+
+.rela.rodata
+ *(.rela.rodata .rela.rodata.* .rela.gnu.linkonce.r.*)
+
+.rela.data.rel.ro
+ *(.rela.data.rel.ro .rela.data.rel.ro.* .rela.gnu.linkonce.d.rel.ro.*)
+
+.rela.data
+ *(.rela.data .rela.data.* .rela.gnu.linkonce.d.*)
+
+.rela.tdata
+ *(.rela.tdata .rela.tdata.* .rela.gnu.linkonce.td.*)
+
+.rela.tbss
+ *(.rela.tbss .rela.tbss.* .rela.gnu.linkonce.tb.*)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rela.got
+ *(.rela.got)
+
+.rela.sdata
+ *(.rela.sdata .rela.sdata.* .rela.gnu.linkonce.s.*)
+
+.rela.sbss
+ *(.rela.sbss .rela.sbss.* .rela.gnu.linkonce.sb.*)
+
+.rela.sdata2
+ *(.rela.sdata2 .rela.sdata2.* .rela.gnu.linkonce.s2.*)
+
+.rela.sbss2
+ *(.rela.sbss2 .rela.sbss2.* .rela.gnu.linkonce.sb2.*)
+
+.rela.bss
+ *(.rela.bss .rela.bss.* .rela.gnu.linkonce.b.*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000        0xf
+ *(.comment)
+ .comment       0x00000000        0xf main.c.o
+                                 0x10 (size before relaxing)
+ .comment       0x0000000f       0x10 ../../../sw/lib/source/neorv32_gpio.c.o
+
+.riscv.attributes
+                0x00000000       0x4c
+ .riscv.attributes
+                0x00000000       0x4c main.c.o
+ .riscv.attributes
+                0x0000004c       0x48 ../../../sw/lib/source/neorv32_gpio.c.o
+ .riscv.attributes
+                0x00000094       0x4a ../../../sw/common/crt0.S.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes .gnu.build.attributes.*)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000       0x90
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 main.c.o
+ .debug_aranges
+                0x00000020       0x50 ../../../sw/lib/source/neorv32_gpio.c.o
+ .debug_aranges
+                0x00000070       0x20 ../../../sw/common/crt0.S.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000      0xb2e
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x00000000      0x692 main.c.o
+ .debug_info    0x00000692      0x476 ../../../sw/lib/source/neorv32_gpio.c.o
+ .debug_info    0x00000b08       0x26 ../../../sw/common/crt0.S.o
+
+.debug_abbrev   0x00000000      0x343
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x1ba main.c.o
+ .debug_abbrev  0x000001ba      0x175 ../../../sw/lib/source/neorv32_gpio.c.o
+ .debug_abbrev  0x0000032f       0x14 ../../../sw/common/crt0.S.o
+
+.debug_line     0x00000000      0x9e7
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x00000000      0x40a main.c.o
+ .debug_line    0x0000040a      0x3b4 ../../../sw/lib/source/neorv32_gpio.c.o
+ .debug_line    0x000007be      0x229 ../../../sw/common/crt0.S.o
+
+.debug_frame    0x00000000       0xb0
+ *(.debug_frame)
+ .debug_frame   0x00000000       0x30 main.c.o
+ .debug_frame   0x00000030       0x80 ../../../sw/lib/source/neorv32_gpio.c.o
+
+.debug_str      0x00000000      0xd83
+ *(.debug_str)
+ .debug_str     0x00000000      0xd83 main.c.o
+                                0xa14 (size before relaxing)
+ .debug_str     0x00000d83      0x5a0 ../../../sw/lib/source/neorv32_gpio.c.o
+ .debug_str     0x00000d83       0x4f ../../../sw/common/crt0.S.o
+
+.debug_loc      0x00000000      0x2bd
+ *(.debug_loc)
+ .debug_loc     0x00000000       0xef main.c.o
+ .debug_loc     0x000000ef      0x1ce ../../../sw/lib/source/neorv32_gpio.c.o
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges   0x00000000       0xc8
+ *(.debug_ranges)
+ .debug_ranges  0x00000000       0x88 main.c.o
+ .debug_ranges  0x00000088       0x40 ../../../sw/lib/source/neorv32_gpio.c.o
+
+.debug_macro
+ *(.debug_macro)
+
+.debug_addr
+ *(.debug_addr)
+
+.gnu.attributes
+ *(.gnu.attributes)
+
+/DISCARD/
+ *(.note.GNU-stack)
+ *(.gnu_debuglink)
+ *(.gnu.lto_*)
+                [!provide]                        PROVIDE (__crt0_max_heap = __neorv32_heap_size)
+                0x800003ff                        PROVIDE (__crt0_ram_last = ((ORIGIN (ram) + LENGTH (ram)) - 0x1))
+                0x80000000                        PROVIDE (__crt0_bss_start = __BSS_START__)
+                0x80000004                        PROVIDE (__crt0_bss_end = __BSS_END__)
+                0x000002e8                        PROVIDE (__crt0_copy_data_src_begin = LOADADDR (.data))
+                0x80000000                        PROVIDE (__crt0_copy_data_dst_begin = ADDR (.data))
+                0x80000000                        PROVIDE (__crt0_copy_data_dst_end = (ADDR (.data) + SIZEOF (.data)))
+OUTPUT(main.elf elf32-littleriscv)

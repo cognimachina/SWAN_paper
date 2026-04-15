@@ -1,0 +1,671 @@
+
+#
+# Mnemonic Maps
+#
+mmap new  -reuse -name {Boolean as Logic} -radix %b -contents {{%c=FALSE -edgepriority 1 -shape low}
+{%c=TRUE -edgepriority 1 -shape high}}
+mmap new  -reuse -name {Example Map} -radix %x -contents {{%b=11???? -bgcolor orange -label REG:%x -linecolor yellow -shape bus}
+{%x=1F -bgcolor red -label ERROR -linecolor white -shape EVENT}
+{%x=2C -bgcolor red -label ERROR -linecolor white -shape EVENT}
+{%x=* -label %x -linecolor gray -shape bus}}
+
+array unset createdGroup
+array set createdGroup {}
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.clk}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.clk1}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.dst_clk}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.dst_is_c0}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.dst_rst_n}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.fd_pkt_insert1}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.fd_pkt_receive2}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.fsm_1[1:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.fsm_1a[1:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.fsm_2[1:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.fsm_2a[1:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.gpio_done_dest}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.gpio_done_src}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.idx}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.mesh_router_stall[1:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.nodes}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.pe1_write_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.pe1_write_pkt[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.pe2_read_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.pe2_read_pkt[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.pkt_recv_cnt2[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.pkt_sent_cnt1[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.router2pe1_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.rst_n}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.rst_n1}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.src_clk}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.src_is_c0}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.src_rst_n}]}
+	} ]]
+set id [waveform add -cdivider divider]
+set id [waveform add -label 0,0,0 -comment {}]
+waveform format $id -namecolor #ff0000
+set id [waveform add -label PE -comment {}]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.cc_per_bit[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.ccperbit_bits[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.clk}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.clk_en_intf[6:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.clk_enintf_bits[6:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.ddlck_detect_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.ddlck_detect_en_bits}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.ddlck_detect_msb_mux[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.ddlck_detect_msb_mux_bits[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.delta_addr_bits[11:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.delta_addr_reg[11:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_gbg_count[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_gbg_rd_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_gbg_rddata[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_gbg_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_if_count[23:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_it_count[23:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_pf_count[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_pf_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_pf_wr_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_pf_wrdata[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_pt_count[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_pt_rd_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_pt_rddata[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_pt_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_router_inp_cnt[27:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.fifo_router_out_cnt[27:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.gbg_rd_en_force}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.gbg_rd_en_force_bits}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.gpio_i[63:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.gpio_o_pin[15:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.mext_irq_i}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.msw_irq_i}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.mtime_irq_i}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.mux_xbus_out[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.node_id_xyz[11:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.router_stall}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.rst_n}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.rv_pktinjection_delay[19:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.rxd_merge_err[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.rxd_merge_err_latch[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.sel_rd_gbgfifodata0}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.sel_rd_gbgfifostat}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.sel_rd_mergeerrstat}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.sel_rd_nodeid}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.sel_rd_pefifodata}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.sel_rd_pefifostat}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.sel_rd_routerfifostat}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.sel_wr_ccperbit}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.sel_wr_clkenintf}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.sel_wr_deltaaddr}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.sel_wr_gbgcfg}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.sel_wr_routerfifodata}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.xbus_ack_i}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.xbus_adr_o[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.xbus_cyc_o}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.xbus_dat_i[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.xbus_dat_o[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.xbus_err_i}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.xbus_sel_o[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.xbus_stb_o}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.xbus_tag_o[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_pe_top.xbus_we_o}]}
+	} ]]
+set id [waveform add -label ROUTER -comment {}]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.cc_per_bit[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.clk}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.clk_en_intf[6:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.ddlck_detect_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.ddlck_detect_msb_mux[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_gbg_count[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_gbg_rd_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_gbg_rddata[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_gbg_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_if_count[23:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_if_ready[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_if_wr_en[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_if_wrdata[263:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_it_count[23:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_it_rd_en[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_it_rddata[263:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_it_ready[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_pf_count[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_pf_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_pf_wr_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_pf_wrdata[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_pt_count[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_pt_rd_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_pt_rddata[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.fifo_pt_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.intf_ser_rxd[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.intf_ser_txd[5:0]}]}
+	} ]]
+waveform hierarchy expand $id
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.rst_n}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.rxd_merge_err[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[0].u_router_top.stall_router}]}
+	} ]]
+set id [waveform add -cdivider divider]
+set id [waveform add -label 1,0,0 -comment {}]
+waveform format $id -namecolor #ff0000
+set id [waveform add -label PE -comment {}]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.cc_per_bit[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.ccperbit_bits[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.clk}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.clk_en_intf[6:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.clk_enintf_bits[6:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.ddlck_detect_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.ddlck_detect_en_bits}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.ddlck_detect_msb_mux[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.ddlck_detect_msb_mux_bits[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.delta_addr_bits[11:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.delta_addr_reg[11:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_gbg_count[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_gbg_rd_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_gbg_rddata[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_gbg_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_if_count[23:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_it_count[23:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_pf_count[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_pf_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_pf_wr_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_pf_wrdata[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_pt_count[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_pt_rd_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_pt_rddata[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_pt_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_router_inp_cnt[27:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.fifo_router_out_cnt[27:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.gbg_rd_en_force}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.gbg_rd_en_force_bits}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.gpio_i[63:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.gpio_o_pin[15:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.mext_irq_i}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.msw_irq_i}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.mtime_irq_i}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.mux_xbus_out[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.node_id_xyz[11:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.router_stall}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.rst_n}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.rv_pktinjection_delay[19:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.rxd_merge_err[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.rxd_merge_err_latch[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.sel_rd_gbgfifodata0}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.sel_rd_gbgfifostat}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.sel_rd_mergeerrstat}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.sel_rd_nodeid}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.sel_rd_pefifodata}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.sel_rd_pefifostat}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.sel_rd_routerfifostat}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.sel_wr_ccperbit}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.sel_wr_clkenintf}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.sel_wr_deltaaddr}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.sel_wr_gbgcfg}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.sel_wr_routerfifodata}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.xbus_ack_i}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.xbus_adr_o[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.xbus_cyc_o}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.xbus_dat_i[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.xbus_dat_o[31:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.xbus_err_i}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.xbus_sel_o[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.xbus_stb_o}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.xbus_tag_o[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_pe_top.xbus_we_o}]}
+	} ]]
+set id [waveform add -label ROUTER -comment {}]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.cc_per_bit[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.clk}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.clk_en_intf[6:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.ddlck_detect_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.ddlck_detect_msb_mux[2:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_gbg_count[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_gbg_rd_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_gbg_rddata[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_gbg_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_if_count[23:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_if_ready[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_if_wr_en[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_if_wrdata[263:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_it_count[23:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_it_rd_en[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_it_rddata[263:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_it_ready[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_pf_count[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_pf_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_pf_wr_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_pf_wrdata[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_pt_count[3:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_pt_rd_en}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_pt_rddata[43:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.fifo_pt_ready}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.intf_ser_rxd[5:0]}]}
+	} ]]
+waveform hierarchy expand $id
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.intf_ser_txd[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.rst_n}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.rxd_merge_err[5:0]}]}
+	} ]]
+set id [waveform add -signals [subst  {
+	{[format {tb_sparkrv3D.u_grid_3D.Zloc[0].Yloc[0].Xloc[1].u_router_top.stall_router}]}
+	} ]]
+set id [waveform add -cdivider divider]
+
+waveform xview limits 0 98748742367fs
+waveform delta load 
